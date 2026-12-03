@@ -106,6 +106,8 @@
 .dg-foot strong{display:block;letter-spacing:.22em}
 .dg-foot span{font-size:.85rem;color:#C9D4EA}
 
+.dg-cta{display:inline-flex;align-items:center;min-height:56px;padding:0 28px;background:var(--accent);color:var(--ink);font-weight:700;font-size:1.05rem;border-radius:999px;text-decoration:none;transition:.2s}
+.dg-cta:hover{background:var(--ink);color:#fff}
 @media (max-width:820px){
   .dg-split{grid-template-columns:1fr}.dg-side{position:static}
   .dg-compare{grid-template-columns:1fr}.dg-col-b{margin-top:0}

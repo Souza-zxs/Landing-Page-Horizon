@@ -5,7 +5,7 @@ import "./diagnostico.css";
 
 type Tag = "div" | "li" | "p";
 
-function Reveal({
+export function Reveal({
   children,
   as = "div",
   className = "",
@@ -47,7 +47,7 @@ function Reveal({
   );
 }
 
-function Arc({ className = "" }: { className?: string }) {
+export function Arc({ className = "" }: { className?: string }) {
   return (
     <svg
       className={className}

@@ -19,6 +19,7 @@ import CyberPage from "./components/cyber/CyberPage";
 import SolucoesPage from "./components/solucoes/SolucoesPage";
 import DiagnosticoPage from "./components/diagnostico/DiagnosticoPage";
 import { itamaraca } from "./components/diagnostico/data";
+import InsightPage from "./components/diagnostico/InsightPage";
 
 function App() {
   const pathname = window.location.pathname;
@@ -33,6 +34,10 @@ function App() {
 
   if (pathname === "/diagnostico/itamaraca" || pathname === "/diagnostico/itamaraca/") {
     return <DiagnosticoPage d={itamaraca} />;
+  }
+
+  if (pathname === "/diagnostico/insight" || pathname === "/diagnostico/insight/") {
+    return <InsightPage />;
   }
 
   if (pathname === "/dashboard") {
