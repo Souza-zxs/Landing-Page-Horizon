@@ -20,6 +20,7 @@ import SolucoesPage from "./components/solucoes/SolucoesPage";
 import DiagnosticoPage from "./components/diagnostico/DiagnosticoPage";
 import { itamaraca } from "./components/diagnostico/data";
 import InsightPage from "./components/diagnostico/InsightPage";
+import InsightEscopoPage from "./components/diagnostico/InsightEscopoPage";
 
 function App() {
   const pathname = window.location.pathname;
@@ -38,6 +39,10 @@ function App() {
 
   if (pathname === "/diagnostico/insight" || pathname === "/diagnostico/insight/") {
     return <InsightPage />;
+  }
+
+  if (pathname === "/diagnostico/insight/escopo" || pathname === "/diagnostico/insight/escopo/") {
+    return <InsightEscopoPage />;
   }
 
   if (pathname === "/dashboard") {

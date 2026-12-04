@@ -204,6 +204,10 @@ export default function InsightPage() {
             Condições e datas a combinar quando forem iniciados.
           </p>
           <p className="dg-note">
+            Escopo completo do Insight OS, com viabilidade e cronograma:{" "}
+            <a href="/diagnostico/insight/escopo">ver documento</a>.
+          </p>
+          <p className="dg-note">
             As datas incluem o recesso de fim de ano e o Carnaval. Elas
             dependem de duas condições externas: a liberação do aplicativo na
             Shopee para produção e a autorização de cada loja pelo seu
