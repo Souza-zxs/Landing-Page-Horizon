@@ -155,7 +155,7 @@ export default function InsightEscopoPage() {
         <div className="dg-wrap">
           <Reveal className="dg-head">
             <p className="dg-eyebrow">Cronograma</p>
-            <h2 id="es-fases" className="dg-h2">Cinco fases, de 07/12/2026 a 10/09/2027</h2>
+            <h2 id="es-fases" className="dg-h2">Cinco fases, de 07/12/2026 a 17/09/2027</h2>
           </Reveal>
           <ol className="dg-problems">
             {fases.map((f) => (

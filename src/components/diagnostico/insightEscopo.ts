@@ -195,28 +195,35 @@ export const fases: Fase[] = [
   },
   {
     n: "2",
-    nome: "Produção e cobrança",
-    periodo: "15/03 a 11/06/2027",
+    nome: "Produção",
+    periodo: "15/03 a 01/06/2027",
     resumo: "O que mais consome horas da equipe passa a ser produzido pelo sistema.",
     entregas: [
       { nome: "Integração TikTok Shop (com o aplicativo aprovado)", periodo: "15/03 a 26/03" },
       { nome: "Insight Studio: imagens com IA", periodo: "29/03 a 07/05" },
-      { nome: "Criação de anúncios com IA e publicação em massa", periodo: "10/05 a 21/05" },
+      { nome: "Criação de anúncios com IA: SEO, kits e variações", periodo: "10/05 a 21/05" },
       { nome: "Descontos e promoções com trava de margem", periodo: "24/05 a 01/06" },
-      { nome: "Relatórios automáticos e Insight Billing", periodo: "02/06 a 11/06" },
     ],
   },
   {
     n: "3",
-    nome: "Performance",
-    periodo: "14/06 a 06/08/2027",
-    resumo: "Ads, inteligência de desempenho, estoque e variações, afiliados e central de alertas completa.",
+    nome: "Gestão e inteligência",
+    periodo: "02/06 a 13/08/2027",
+    resumo: "Ads, estoque, indicadores, relatórios e a cobrança automática da assessoria.",
+    entregas: [
+      { nome: "Insight Ads: métricas, campanhas deficitárias e escala", periodo: "02/06 a 25/06" },
+      { nome: "Estoque por SKU, ruptura e reposição", periodo: "28/06 a 09/07" },
+      { nome: "Indicadores e inteligência de desempenho", periodo: "12/07 a 23/07" },
+      { nome: "Relatórios automáticos", periodo: "26/07 a 30/07" },
+      { nome: "TikTok Shop e Shopee avançados", periodo: "02/08 a 06/08" },
+      { nome: "Insight Billing", periodo: "09/08 a 13/08" },
+    ],
   },
   {
     n: "4",
-    nome: "Inteligência",
-    periodo: "09/08 a 10/09/2027",
-    resumo: "Deep Insight, concorrência no que for permitido e automações de escala.",
+    nome: "Escala",
+    periodo: "16/08 a 17/09/2027",
+    resumo: "Deep Insight, automações avançadas, concorrência no que for permitido, recomendações automáticas e otimização contínua.",
   },
 ];
 
@@ -230,8 +237,10 @@ export const riscos: string[] = [
 
 export const prontos: string[] = [
   "Isolamento dos dados de cada cliente, testado",
-  "Controle de usuários e permissões",
   "Proteção das credenciais de acesso",
   "Registro de todas as ações executadas",
   "Arquitetura modular para novos marketplaces",
+  "Conexão das lojas Shopee por autorização oficial",
+  "Filas e sincronização automática de produtos e pedidos",
+  "Backup automático diário",
 ];
