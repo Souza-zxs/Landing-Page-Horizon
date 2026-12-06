@@ -3,6 +3,7 @@ import horizonIcon from "../assets/horizon-icon.png";
 import AmbientBackground from "./AmbientBackground";
 import { Arc, Reveal } from "./diagnostico/DiagnosticoPage";
 import type { Proposta } from "../types/proposta";
+import { propostaInsight } from "../data/propostaInsight";
 import "./diagnostico/diagnostico.css";
 import "./diagnostico/proposta.css";
 
@@ -10,6 +11,9 @@ const currencyFormatter = new Intl.NumberFormat("pt-BR", {
   style: "currency",
   currency: "BRL",
 });
+
+// Propostas cujo conteúdo está no código; as demais vêm do painel (/dashboard/propostas).
+const FIXAS: Record<string, Proposta> = { [propostaInsight.slug]: propostaInsight };
 
 type PropostaPublicaProps = {
   slug: string;
@@ -36,6 +40,12 @@ export default function PropostaPublica({ slug }: PropostaPublicaProps) {
   useEffect(() => {
     setLoading(true);
     setNotFound(false);
+
+    if (FIXAS[slug]) {
+      setProposta(FIXAS[slug]);
+      setLoading(false);
+      return;
+    }
 
     fetch(`/api/proposta?slug=${encodeURIComponent(slug)}`)
       .then(async (res) => {

@@ -21,7 +21,6 @@ import DiagnosticoPage from "./components/diagnostico/DiagnosticoPage";
 import { itamaraca } from "./components/diagnostico/data";
 import InsightPage from "./components/diagnostico/InsightPage";
 import InsightEscopoPage from "./components/diagnostico/InsightEscopoPage";
-import InsightPropostaPage from "./components/diagnostico/InsightPropostaPage";
 
 function App() {
   const pathname = window.location.pathname;
@@ -43,7 +42,8 @@ function App() {
   }
 
   if (pathname === "/diagnostico/insight/proposta" || pathname === "/diagnostico/insight/proposta/") {
-    return <InsightPropostaPage />;
+    // Link já enviado continua valendo, agora no modelo de proposta.
+    return <PropostaPublica slug="insight-os" />;
   }
   if (pathname === "/diagnostico/insight/escopo" || pathname === "/diagnostico/insight/escopo/") {
     return <InsightEscopoPage />;

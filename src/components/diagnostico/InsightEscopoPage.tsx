@@ -213,7 +213,7 @@ export default function InsightEscopoPage() {
             <h2 id="es-prox" className="dg-h2">O investimento está na proposta</h2>
           </Reveal>
           <Reveal>
-            <a className="dg-cta" href="/diagnostico/insight/proposta">
+            <a className="dg-cta" href="/proposta/insight-os">
               Ver a proposta e os valores
             </a>
           </Reveal>
