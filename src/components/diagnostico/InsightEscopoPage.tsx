@@ -184,8 +184,8 @@ export default function InsightEscopoPage() {
           </ol>
           <p className="dg-note">
             Cada entrega fica disponível para uso assim que termina, sem
-            esperar o fim da fase. As duas primeiras entregas da Fase 1
-            correspondem aos Marcos 1 e 2 já combinados. As datas consideram o
+            esperar o fim da fase. As quatro primeiras entregas da Fase 1
+            formam a proposta atual, até 27/02/2027. As datas consideram o
             recesso de fim de ano e o Carnaval, e a entrada do TikTok Shop e de
             Ads depende da aprovação dos aplicativos pelas plataformas.
           </p>
@@ -210,16 +210,11 @@ export default function InsightEscopoPage() {
         <div className="dg-wrap">
           <Reveal className="dg-head">
             <p className="dg-eyebrow">Próximo passo</p>
-            <h2 id="es-prox" className="dg-h2">Vamos alinhar o investimento?</h2>
+            <h2 id="es-prox" className="dg-h2">O investimento está na proposta</h2>
           </Reveal>
           <Reveal>
-            <a
-              className="dg-cta"
-              href="https://wa.me/5583987999393?text=Ol%C3%A1%2C%20vi%20o%20escopo%20do%20Insight%20OS%20e%20quero%20conversar%20sobre%20o%20investimento."
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Chamar no WhatsApp: (83) 98799-9393
+            <a className="dg-cta" href="/diagnostico/insight/proposta">
+              Ver a proposta e os valores
             </a>
           </Reveal>
           <p className="dg-note">
