@@ -48,7 +48,12 @@ export const propostaInsight: Proposta = {
     {
       titulo: "Fase 1 · Relatórios semanais automáticos",
       descricao:
-        "Todo domingo o sistema gera sozinho o relatório da semana de todas as contas: faturamento, pedidos, ticket médio, comparação com a semana anterior, mais vendidos, quedas, produtos abaixo da margem e estoque acabando. Fica no sistema, pronto para salvar em PDF, e o resumo de cada conta vai para o WhatsApp do cliente.",
+        "Todo domingo o sistema gera sozinho o relatório da semana de todas as contas: faturamento, pedidos, ticket médio, comparação com a semana anterior, mais vendidos, quedas, produtos abaixo da margem e estoque acabando. Fica no sistema, pronto para salvar em PDF, com o resumo de cada conta pronto para enviar no WhatsApp do cliente com um toque. O envio automático é um opcional.",
+    },
+    {
+      titulo: "Opcional · WhatsApp automático (+ R$ 100 por mês)",
+      descricao:
+        "O resumo da semana sai sozinho no domingo, sem ninguém apertar enviar. Usa uma conexão não oficial do WhatsApp, que contraria os termos de uso do aplicativo: o número pode ser bloqueado e perdido, sem aviso e sem recuperação garantida. Recomendamos um chip só para isso e envio apenas a clientes que concordaram em receber. Ao contratar o opcional, a Insight declara conhecer e aceitar esse risco, e a Horizon não responde por bloqueio do número.",
     },
     {
       titulo: "Fase 1 · Operação da equipe automatizada",
@@ -96,9 +101,9 @@ export const propostaInsight: Proposta = {
   investimentoEntrada: 2500,
   investimentoSaldo: 4000,
   investimentoPrazo:
-    "Valor da Fase 1. Entrada de R$ 2.500 via Pix no início. Saldo de R$ 4.000 em indicação de clientes para os serviços da Horizon, até 30/06/2027. Mensalidade de R$ 500 a partir de março de 2027.",
+    "Valor da Fase 1. Entrada de R$ 2.500 via Pix no início. Saldo de R$ 4.000 em indicação de clientes para os serviços da Horizon, até 30/06/2027. Mensalidade de R$ 500 a partir de março de 2027, ou R$ 600 com o WhatsApp automático.",
   investimentoNota:
-    "Conta o valor que os clientes indicados efetivamente pagarem à Horizon; se não somar R$ 4.000 até 30/06/2027, a diferença é paga via Pix. A mensalidade cobre hospedagem, backup, correções e suporte. O uso de IA (como as imagens, na chave do Gemini da Insight), mensagens oficiais de WhatsApp e tarifas de pagamento são cobrados pelos próprios fornecedores. O sistema é da Horizon, com direito de uso da Insight enquanto a mensalidade estiver ativa; os dados são da Insight e podem ser exportados quando ela quiser.",
+    "Conta o valor que os clientes indicados efetivamente pagarem à Horizon; se não somar R$ 4.000 até 30/06/2027, a diferença é paga via Pix. A mensalidade cobre hospedagem, backup, correções e suporte. O WhatsApp automático (+ R$ 100) é opcional, só é ligado com o aceite por escrito do risco de perda do número e pode ser cancelado quando a Insight quiser. O uso de IA (como as imagens, na chave do Gemini da Insight), mensagens oficiais de WhatsApp e tarifas de pagamento são cobrados pelos próprios fornecedores. O sistema é da Horizon, com direito de uso da Insight enquanto a mensalidade estiver ativa; os dados são da Insight e podem ser exportados quando ela quiser.",
   foraEscopo:
     "As Fases 2, 3 e 4 fazem parte do plano e não estão neste valor: cada uma é orçada antes de começar, com o que a fase anterior mostrar na prática. Um assistente de IA próprio não faz parte do plano: a Insight pode ligar ao sistema, pelo MCP, o assistente que já contratar. TikTok Shop e Ads dependem de aprovação das plataformas. Os prazos dependem de os donos autorizarem as lojas e de a Shopee liberar o aplicativo.",
   contatoNome: null,
