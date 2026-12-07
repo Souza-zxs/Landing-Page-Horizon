@@ -17,7 +17,7 @@ export const propostaInsight: Proposta = {
   contexto: [
     "A Insight cuida de dezenas de lojas com uma equipe pequena, e boa parte das horas vai em tarefas repetidas: entrar conta por conta, conferir anúncios, calcular preço, produzir imagens, ajustar promoções, montar relatórios e cobrar clientes.",
     "O objetivo é que a assessoria cresça sem aumentar a equipe na mesma proporção. Para isso o sistema centraliza as lojas, automatiza o que as plataformas permitem e deixa para as pessoas só as decisões, sempre com aprovação no que mexe em preço, desconto e orçamento.",
-    "A Fase 1, com o valor fechado nesta proposta, é a base sobre a qual todo o resto roda. Parte dela já está construída e no ar, aguardando a Shopee liberar o aplicativo para a validação com lojas reais.",
+    "A Fase 1 é a base sobre a qual todo o resto roda, e o valor desta proposta cobre o plano inteiro em duas etapas. Parte dela já está construída e no ar, aguardando a Shopee liberar o aplicativo para a validação com lojas reais.",
   ].join("\n"),
   escopo: [
     {
@@ -48,12 +48,7 @@ export const propostaInsight: Proposta = {
     {
       titulo: "Fase 1 · Relatórios semanais automáticos",
       descricao:
-        "Todo domingo o sistema gera sozinho o relatório da semana de todas as contas: faturamento, pedidos, ticket médio, comparação com a semana anterior, mais vendidos, quedas, produtos abaixo da margem e estoque acabando. Fica no sistema, pronto para salvar em PDF, com o resumo de cada conta pronto para enviar no WhatsApp do cliente com um toque. O envio automático é um opcional.",
-    },
-    {
-      titulo: "Opcional · WhatsApp automático (+ R$ 100 por mês)",
-      descricao:
-        "O resumo da semana sai sozinho no domingo, sem ninguém apertar enviar. Usa uma conexão não oficial do WhatsApp, que contraria os termos de uso do aplicativo: o número pode ser bloqueado e perdido, sem aviso e sem recuperação garantida. Recomendamos um chip só para isso e envio apenas a clientes que concordaram em receber. Ao contratar o opcional, a Insight declara conhecer e aceitar esse risco, e a Horizon não responde por bloqueio do número.",
+        "Todo domingo o sistema gera sozinho o relatório da semana de todas as contas: faturamento, pedidos, ticket médio, comparação com a semana anterior, mais vendidos, quedas, produtos abaixo da margem e estoque acabando. Fica no sistema, pronto para salvar em PDF, com o resumo de cada conta pronto para enviar no WhatsApp do cliente com um toque.",
     },
     {
       titulo: "Fase 1 · Operação da equipe automatizada",
@@ -63,7 +58,7 @@ export const propostaInsight: Proposta = {
     {
       titulo: "Fase 2 · Produção",
       descricao:
-        "TikTok Shop no mesmo painel. Insight Studio completo, com vídeos e conteúdos para criadores. Variações e kits publicados em várias lojas. Descontos, cupons e promoções com trava de margem mínima.",
+        "TikTok Shop no mesmo painel. Insight Studio com vídeos e conteúdos para criadores. Variações e kits publicados em várias lojas. Descontos, cupons e promoções com trava de margem mínima.",
     },
     {
       titulo: "Fase 3 · Gestão e inteligência",
@@ -74,6 +69,11 @@ export const propostaInsight: Proposta = {
       titulo: "Fase 4 · Escala",
       descricao:
         "Criação de anúncios com IA (título, descrição e SEO), quando as correções acumuladas pela equipe derem base para ela aprender o padrão da Insight. Automações avançadas, recomendações automáticas e acompanhamento de concorrência no que for permitido.",
+    },
+    {
+      titulo: "APIs não oficiais: WhatsApp e Shopee",
+      descricao:
+        "Envio automático do resumo no WhatsApp, sem ninguém apertar enviar, e o que a API oficial da Shopee não permite fazer, pela subconta. As duas contrariam os termos de uso das plataformas: o número de WhatsApp pode ser bloqueado e perdido, e a loja ou a subconta pode ser restringida, sem aviso e sem recuperação garantida. Só são ligadas com o aceite por escrito da Insight e a autorização do dono de cada loja, e a Horizon não responde por bloqueio ou restrição.",
     },
   ],
   stack: ["APIs oficiais", "TypeScript", "PostgreSQL com isolamento por cliente", "Filas em segundo plano", "Backup diário", "API e MCP para integrar outros sistemas"],
@@ -93,19 +93,17 @@ export const propostaInsight: Proposta = {
     { periodo: "14/12 a 16/01/2027", titulo: "Fase 1 · Integração e painel", descricao: "Primeira entrega utilizável pela equipe." },
     { periodo: "18/01 a 12/02/2027", titulo: "Fase 1 · Diagnóstico e precificação", descricao: "Custos importados, diagnóstico salvo, preços e margens por produto." },
     { periodo: "15/02 a 27/02/2027", titulo: "Fase 1 · Anúncios, imagens, Ads, relatórios e equipe", descricao: "Conclusão da Fase 1." },
-    { periodo: "15/03 a 01/06/2027", titulo: "Fase 2 · Produção", descricao: "TikTok Shop, Studio completo, variações, kits e promoções." },
-    { periodo: "02/06 a 13/08/2027", titulo: "Fase 3 · Gestão e inteligência", descricao: "Ações em Ads, estoque e Insight Billing." },
-    { periodo: "16/08 a 17/09/2027", titulo: "Fase 4 · Escala", descricao: "Criação de anúncios com IA e automações avançadas." },
+    { periodo: "Após quitar os R$ 4.000", titulo: "Fases 2, 3 e 4 e APIs não oficiais", descricao: "Começam quando o saldo estiver quitado, uma fase de cada vez, na ordem acima. O prazo de cada uma é combinado no início dela." },
   ],
   investimentoValor: 6500,
   investimentoEntrada: 2500,
   investimentoSaldo: 4000,
   investimentoPrazo:
-    "Valor da Fase 1. Entrada de R$ 2.500 via Pix no início. Saldo de R$ 4.000 em indicação de clientes para os serviços da Horizon, até 30/06/2027. Mensalidade de R$ 500 a partir de março de 2027, ou R$ 600 com o WhatsApp automático.",
+    "Entrada de R$ 2.500 via Pix no início. Saldo de R$ 4.000 em indicação de clientes para os serviços da Horizon, até 30/06/2027. Mensalidade de R$ 500 a partir de março de 2027.",
   investimentoNota:
-    "Conta o valor que os clientes indicados efetivamente pagarem à Horizon; se não somar R$ 4.000 até 30/06/2027, a diferença é paga via Pix. A mensalidade cobre hospedagem, backup, correções e suporte. O WhatsApp automático (+ R$ 100) é opcional, só é ligado com o aceite por escrito do risco de perda do número e pode ser cancelado quando a Insight quiser. O uso de IA (como as imagens, na chave do Gemini da Insight), mensagens oficiais de WhatsApp e tarifas de pagamento são cobrados pelos próprios fornecedores. O sistema é da Horizon, com direito de uso da Insight enquanto a mensalidade estiver ativa; os dados são da Insight e podem ser exportados quando ela quiser.",
+    "A entrada libera a Fase 1. O saldo cobre as Fases 2, 3 e 4 e as APIs não oficiais, na versão essencial de cada módulo; recursos além do descrito aqui são orçados à parte. Conta o valor que os clientes indicados efetivamente pagarem à Horizon; se não somar R$ 4.000 até 30/06/2027, a diferença é paga via Pix. A mensalidade cobre hospedagem, backup, correções e suporte. O uso de IA (como as imagens, na chave do Gemini da Insight), mensagens oficiais de WhatsApp e tarifas de pagamento são cobrados pelos próprios fornecedores. O sistema é da Horizon, com direito de uso da Insight enquanto a mensalidade estiver ativa; os dados são da Insight e podem ser exportados quando ela quiser.",
   foraEscopo:
-    "As Fases 2, 3 e 4 fazem parte do plano e não estão neste valor: cada uma é orçada antes de começar, com o que a fase anterior mostrar na prática. Um assistente de IA próprio não faz parte do plano: a Insight pode ligar ao sistema, pelo MCP, o assistente que já contratar. TikTok Shop e Ads dependem de aprovação das plataformas. Os prazos dependem de os donos autorizarem as lojas e de a Shopee liberar o aplicativo.",
+    "Um assistente de IA próprio não faz parte do plano: a Insight pode ligar ao sistema, pelo MCP, o assistente que já contratar. TikTok Shop e Ads dependem de aprovação das plataformas. Os prazos dependem de os donos autorizarem as lojas e de a Shopee liberar o aplicativo.",
   contatoNome: null,
   contatoEmail: null,
   contatoTelefone: null,
