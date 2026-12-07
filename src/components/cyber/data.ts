@@ -92,3 +92,26 @@ export const PRINCIPIOS = [
     text: "Se fizer sentido, a Horizon pode apoiar a implementação das melhorias com as demais frentes de tecnologia da empresa.",
   },
 ];
+
+export const CONTRATACAO = [
+  {
+    title: "Primeira conversa",
+    text: "Entendemos o negócio, o que a operação não pode perder e o que motivou o contato. Nenhum teste é feito aqui.",
+  },
+  {
+    title: "Acordo de confidencialidade",
+    text: "Assinado antes de você compartilhar detalhes técnicos.",
+  },
+  {
+    title: "Levantamento do escopo",
+    text: "Listamos juntos sistemas, ambientes e acessos, e também o que fica de fora.",
+  },
+  {
+    title: "Proposta",
+    text: "Escopo, entregas, prazo, valor, condições de pagamento e validade, por escrito.",
+  },
+  {
+    title: "Contrato e autorização de testes",
+    text: "Define o que pode ser testado, em quais datas, quem autoriza e quem avisar em uma emergência.",
+  },
+];

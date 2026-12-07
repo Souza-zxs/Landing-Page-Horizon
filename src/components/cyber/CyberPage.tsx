@@ -8,7 +8,7 @@ import SectionTag from "../SectionTag";
 import { useDocumentMeta } from "../../hooks/useDocumentMeta";
 import { smoothScrollToElement } from "../../lib/smoothScroll";
 import { openWhatsapp } from "../../lib/whatsapp";
-import { AREAS, BENEFICIOS, ESCOPO, ETAPAS, PRINCIPIOS } from "./data";
+import { AREAS, BENEFICIOS, CONTRATACAO, ESCOPO, ETAPAS, PRINCIPIOS } from "./data";
 
 const URL_CANONICA = "https://horizonlabs.com.br/cyber";
 const TITULO = "Horizon Labs Cyber — Cyber Assessment e diagnóstico de segurança digital";
@@ -143,10 +143,74 @@ export default function CyberPage() {
             </div>
           </section>
 
+          <section aria-labelledby="contratacao-titulo" className="relative pb-16 sm:pb-20 lg:pb-24">
+            <div className="max-w-[1440px] mx-auto px-5 sm:px-8 lg:px-12">
+              <div className="mb-6 sm:mb-8">
+                <SectionTag index={3} label="Até o contrato" variant="dark" />
+              </div>
+              <div className="grid grid-cols-1 lg:grid-cols-[0.8fr_1.2fr] gap-10 lg:gap-16 items-start">
+                <div className="lg:sticky lg:top-28">
+                  <h2
+                    id="contratacao-titulo"
+                    className="text-[clamp(1.5rem,4.5vw,2.6rem)] font-medium leading-[1.12] tracking-[-0.02em] text-white mb-4"
+                  >
+                    Da primeira conversa <span className="text-horizon-orange">ao contrato.</span>
+                  </h2>
+                  <p className="text-[15px] leading-relaxed text-white/70 max-w-md">
+                    Antes de olhar qualquer sistema, combinamos por escrito o que será feito, por quem e dentro de quais
+                    limites.
+                  </p>
+                </div>
+                <ol className="relative">
+                  <span aria-hidden="true" className="absolute left-[17px] top-4 bottom-10 w-px bg-white/20" />
+                  {CONTRATACAO.map(({ title, text }, i) => {
+                    const ultima = i === CONTRATACAO.length - 1;
+                    return (
+                      <motion.li
+                        key={title}
+                        initial={{ opacity: 0, y: 20 }}
+                        whileInView={{ opacity: 1, y: 0 }}
+                        viewport={{ once: true, amount: 0.5 }}
+                        transition={{ duration: 0.45, ease: EASE }}
+                        className="relative grid grid-cols-[36px_1fr] gap-x-5 pb-8 last:pb-0"
+                      >
+                        <span
+                          aria-hidden="true"
+                          className={`relative w-9 h-9 rounded-full flex items-center justify-center text-[13px] font-semibold ${
+                            ultima ? "bg-horizon-orange text-navy" : "bg-navy text-white border border-white/30"
+                          }`}
+                        >
+                          {i + 1}
+                        </span>
+                        <div className={ultima ? "rounded-2xl bg-white p-5 sm:p-6" : "pt-1.5"}>
+                          <h3
+                            className={`text-[17px] sm:text-lg font-semibold tracking-tight mb-1.5 ${ultima ? "text-navy" : "text-white"}`}
+                          >
+                            {title}
+                          </h3>
+                          <p
+                            className={`text-[14px] sm:text-[15px] leading-relaxed max-w-xl ${ultima ? "text-gray-700" : "text-white/70"}`}
+                          >
+                            {text}
+                          </p>
+                          {ultima && (
+                            <p className="mt-3 text-[14px] sm:text-[15px] font-semibold text-navy">
+                              Sem autorização por escrito, nenhuma análise técnica começa.
+                            </p>
+                          )}
+                        </div>
+                      </motion.li>
+                    );
+                  })}
+                </ol>
+              </div>
+            </div>
+          </section>
+
           <section aria-labelledby="atuacao-titulo" className="relative pb-16 sm:pb-20 lg:pb-24">
             <div className="max-w-[1440px] mx-auto px-5 sm:px-8 lg:px-12">
               <div className="mb-6 sm:mb-8">
-                <SectionTag index={3} label="Como atuamos" variant="dark" />
+                <SectionTag index={4} label="Como atuamos" variant="dark" />
               </div>
               <h2
                 id="atuacao-titulo"
@@ -180,7 +244,7 @@ export default function CyberPage() {
           <section aria-labelledby="principios-titulo" className="relative pb-16 sm:pb-20 lg:pb-24">
             <div className="max-w-[1440px] mx-auto px-5 sm:px-8 lg:px-12">
               <div className="mb-6 sm:mb-8">
-                <SectionTag index={4} label="Como conduzimos" variant="dark" />
+                <SectionTag index={5} label="Como conduzimos" variant="dark" />
               </div>
               <h2
                 id="principios-titulo"
