@@ -38,27 +38,37 @@ export const propostaInsight: Proposta = {
     {
       titulo: "Fase 1 · Gestão dos anúncios e imagens com IA",
       descricao:
-        "Todos os anúncios das lojas em uma tela, com filtros por cliente, situação, nota e margem, e edição em massa com aprovação. A partir da foto real do produto, a IA gera capa em fundo branco, foto ambientada, detalhe e vista de cima, e cada imagem só entra no anúncio depois de aprovada. Usa a chave do Gemini (Google) que a Insight coloca no sistema, com limite mensal de gasto.",
+        "Todos os anúncios das lojas em uma tela, com filtros por cliente, situação, nota e margem, e edição em massa com aprovação. A partir da foto real do produto, a IA gera capa em fundo branco, foto ambientada, detalhe e vista de cima, e cada imagem só entra no anúncio depois de aprovada. Usa a chave do Gemini (Google) que a Insight coloca no sistema, com limite mensal de gasto. Todo anúncio criado passa por análise e ajuste da equipe, e essas correções ficam registradas.",
     },
     {
-      titulo: "Fase 1 · Operação da equipe",
+      titulo: "Fase 1 · Shopee Ads no painel",
       descricao:
-        "Quadro de tarefas com responsável, prazo, prioridade e checklist. Roteiro de implantação para cada cliente novo, atrasos e carga de cada pessoa, e alertas que viram tarefa com um clique.",
+        "Investimento, impressões, cliques, vendas e retorno das campanhas de cada loja dentro do sistema, com destaque para o que está dando prejuízo. Depende de a Shopee aprovar o aplicativo de Ads e de cada loja autorizar.",
+    },
+    {
+      titulo: "Fase 1 · Relatórios semanais automáticos",
+      descricao:
+        "Todo domingo o sistema gera sozinho o relatório da semana de todas as contas: faturamento, pedidos, ticket médio, comparação com a semana anterior, mais vendidos, quedas, produtos abaixo da margem e estoque acabando. Fica no sistema, pronto para salvar em PDF.",
+    },
+    {
+      titulo: "Fase 1 · Operação da equipe automatizada",
+      descricao:
+        "Quadro de tarefas com responsável, prazo, prioridade e checklist, que já está pronto. Mapeamos com a Insight como o processo acontece hoje e automatizamos a abertura e o acompanhamento das tarefas a partir dele.",
     },
     {
       titulo: "Fase 2 · Produção",
       descricao:
-        "TikTok Shop no mesmo painel. Insight Studio completo, com vídeos e conteúdos para criadores. Criação de anúncios com IA (título, descrição e SEO), variações e kits publicados em várias lojas. Descontos, cupons e promoções com trava de margem mínima.",
+        "TikTok Shop no mesmo painel. Insight Studio completo, com vídeos e conteúdos para criadores. Variações e kits publicados em várias lojas. Descontos, cupons e promoções com trava de margem mínima.",
     },
     {
       titulo: "Fase 3 · Gestão e inteligência",
       descricao:
-        "Insight Ads, com campanhas deficitárias e oportunidades de escala. Estoque por SKU e previsão de ruptura. Indicadores de desempenho, relatórios automáticos por e-mail e WhatsApp, afiliados e criadores. Insight Billing: cobrança automática por faixa de faturamento, Pix, boleto e inadimplência.",
+        "Ações sobre as campanhas de Ads com aprovação. Estoque por SKU e previsão de ruptura. Envio dos relatórios por e-mail e WhatsApp, afiliados e criadores. Insight Billing: cobrança automática por faixa de faturamento, Pix, boleto e inadimplência.",
     },
     {
       titulo: "Fase 4 · Escala",
       descricao:
-        "Deep Insight, o assistente de IA que responde quais clientes precisam de atenção e transforma a resposta em tarefa. Automações avançadas, recomendações automáticas e acompanhamento de concorrência no que for permitido.",
+        "Criação de anúncios com IA (título, descrição e SEO), quando as correções acumuladas pela equipe derem base para ela aprender o padrão da Insight. Automações avançadas, recomendações automáticas e acompanhamento de concorrência no que for permitido.",
     },
   ],
   stack: ["APIs oficiais", "TypeScript", "PostgreSQL com isolamento por cliente", "Filas em segundo plano", "Backup diário", "API e MCP para integrar outros sistemas"],
@@ -68,17 +78,19 @@ export const propostaInsight: Proposta = {
     "Diagnóstico salvo e relatório em PDF de cada cliente",
     "Calculadora e simulador de preço com margem por cliente",
     "Painel de anúncios com edição em massa, aprovação e imagens com IA",
-    "Quadro de tarefas e roteiro de implantação para a equipe",
+    "Quadro de tarefas e roteiro de implantação, com o processo da equipe automatizado",
+    "Shopee Ads dentro do painel, depois da aprovação do aplicativo",
+    "Relatório de todas as contas gerado todo domingo",
     "Hospedagem, backup diário, correções e suporte na mensalidade",
   ],
   cronograma: [
     { periodo: "07/12 a 12/12/2026", titulo: "Validação", descricao: "Primeiras chamadas reais à Shopee com uma loja própria e pedido dos aplicativos que dependem de aprovação." },
     { periodo: "14/12 a 16/01/2027", titulo: "Fase 1 · Integração e painel", descricao: "Primeira entrega utilizável pela equipe." },
     { periodo: "18/01 a 12/02/2027", titulo: "Fase 1 · Diagnóstico e precificação", descricao: "Custos importados, diagnóstico salvo, preços e margens por produto." },
-    { periodo: "15/02 a 27/02/2027", titulo: "Fase 1 · Anúncios, imagens e equipe", descricao: "Conclusão da Fase 1." },
-    { periodo: "15/03 a 01/06/2027", titulo: "Fase 2 · Produção", descricao: "TikTok Shop, Studio completo, criação de anúncios com IA e promoções." },
-    { periodo: "02/06 a 13/08/2027", titulo: "Fase 3 · Gestão e inteligência", descricao: "Ads, estoque, relatórios e Insight Billing." },
-    { periodo: "16/08 a 17/09/2027", titulo: "Fase 4 · Escala", descricao: "Deep Insight e automações avançadas." },
+    { periodo: "15/02 a 27/02/2027", titulo: "Fase 1 · Anúncios, imagens, Ads, relatórios e equipe", descricao: "Conclusão da Fase 1." },
+    { periodo: "15/03 a 01/06/2027", titulo: "Fase 2 · Produção", descricao: "TikTok Shop, Studio completo, variações, kits e promoções." },
+    { periodo: "02/06 a 13/08/2027", titulo: "Fase 3 · Gestão e inteligência", descricao: "Ações em Ads, estoque, envio de relatórios e Insight Billing." },
+    { periodo: "16/08 a 17/09/2027", titulo: "Fase 4 · Escala", descricao: "Criação de anúncios com IA e automações avançadas." },
   ],
   investimentoValor: 6500,
   investimentoEntrada: 2500,
@@ -88,7 +100,7 @@ export const propostaInsight: Proposta = {
   investimentoNota:
     "Conta o valor que os clientes indicados efetivamente pagarem à Horizon; se não somar R$ 4.000 até 30/06/2027, a diferença é paga via Pix. A mensalidade cobre hospedagem, backup, correções e suporte. O uso de IA (como as imagens, na chave do Gemini da Insight), mensagens oficiais de WhatsApp e tarifas de pagamento são cobrados pelos próprios fornecedores. O sistema é da Horizon, com direito de uso da Insight enquanto a mensalidade estiver ativa; os dados são da Insight e podem ser exportados quando ela quiser.",
   foraEscopo:
-    "As Fases 2, 3 e 4 fazem parte do plano e não estão neste valor: cada uma é orçada antes de começar, com o que a fase anterior mostrar na prática. TikTok Shop e Ads dependem de aprovação das plataformas. Os prazos dependem de os donos autorizarem as lojas e de a Shopee liberar o aplicativo.",
+    "As Fases 2, 3 e 4 fazem parte do plano e não estão neste valor: cada uma é orçada antes de começar, com o que a fase anterior mostrar na prática. Um assistente de IA próprio não faz parte do plano: a Insight pode ligar ao sistema, pelo MCP, o assistente que já contratar. TikTok Shop e Ads dependem de aprovação das plataformas. Os prazos dependem de os donos autorizarem as lojas e de a Shopee liberar o aplicativo.",
   contatoNome: null,
   contatoEmail: null,
   contatoTelefone: null,
