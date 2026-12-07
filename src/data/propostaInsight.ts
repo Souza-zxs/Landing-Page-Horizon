@@ -48,7 +48,7 @@ export const propostaInsight: Proposta = {
     {
       titulo: "Fase 1 · Relatórios semanais automáticos",
       descricao:
-        "Todo domingo o sistema gera sozinho o relatório da semana de todas as contas: faturamento, pedidos, ticket médio, comparação com a semana anterior, mais vendidos, quedas, produtos abaixo da margem e estoque acabando. Fica no sistema, pronto para salvar em PDF.",
+        "Todo domingo o sistema gera sozinho o relatório da semana de todas as contas: faturamento, pedidos, ticket médio, comparação com a semana anterior, mais vendidos, quedas, produtos abaixo da margem e estoque acabando. Fica no sistema, pronto para salvar em PDF, e o resumo de cada conta vai para o WhatsApp do cliente.",
     },
     {
       titulo: "Fase 1 · Operação da equipe automatizada",
@@ -63,7 +63,7 @@ export const propostaInsight: Proposta = {
     {
       titulo: "Fase 3 · Gestão e inteligência",
       descricao:
-        "Ações sobre as campanhas de Ads com aprovação. Estoque por SKU e previsão de ruptura. Envio dos relatórios por e-mail e WhatsApp, afiliados e criadores. Insight Billing: cobrança automática por faixa de faturamento, Pix, boleto e inadimplência.",
+        "Ações sobre as campanhas de Ads com aprovação. Estoque por SKU e previsão de ruptura. Envio dos relatórios completos por e-mail, afiliados e criadores. Insight Billing: cobrança automática por faixa de faturamento, Pix, boleto e inadimplência.",
     },
     {
       titulo: "Fase 4 · Escala",
@@ -89,7 +89,7 @@ export const propostaInsight: Proposta = {
     { periodo: "18/01 a 12/02/2027", titulo: "Fase 1 · Diagnóstico e precificação", descricao: "Custos importados, diagnóstico salvo, preços e margens por produto." },
     { periodo: "15/02 a 27/02/2027", titulo: "Fase 1 · Anúncios, imagens, Ads, relatórios e equipe", descricao: "Conclusão da Fase 1." },
     { periodo: "15/03 a 01/06/2027", titulo: "Fase 2 · Produção", descricao: "TikTok Shop, Studio completo, variações, kits e promoções." },
-    { periodo: "02/06 a 13/08/2027", titulo: "Fase 3 · Gestão e inteligência", descricao: "Ações em Ads, estoque, envio de relatórios e Insight Billing." },
+    { periodo: "02/06 a 13/08/2027", titulo: "Fase 3 · Gestão e inteligência", descricao: "Ações em Ads, estoque e Insight Billing." },
     { periodo: "16/08 a 17/09/2027", titulo: "Fase 4 · Escala", descricao: "Criação de anúncios com IA e automações avançadas." },
   ],
   investimentoValor: 6500,
