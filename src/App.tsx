@@ -22,6 +22,7 @@ import { itamaraca } from "./components/diagnostico/data";
 import InsightPage from "./components/diagnostico/InsightPage";
 import InsightEscopoPage from "./components/diagnostico/InsightEscopoPage";
 import Plano2027Page from "./components/diagnostico/Plano2027Page";
+import ZyraComercialPage from "./components/diagnostico/ZyraComercialPage";
 
 function App() {
   const pathname = window.location.pathname;
@@ -52,6 +53,10 @@ function App() {
 
   if (pathname === "/diagnostico/horizon-2027" || pathname === "/diagnostico/horizon-2027/") {
     return <Plano2027Page />;
+  }
+
+  if (pathname === "/diagnostico/zyra-hdm" || pathname === "/diagnostico/zyra-hdm/") {
+    return <ZyraComercialPage />;
   }
 
   if (pathname === "/dashboard") {
