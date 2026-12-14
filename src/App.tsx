@@ -21,6 +21,7 @@ import DiagnosticoPage from "./components/diagnostico/DiagnosticoPage";
 import { itamaraca } from "./components/diagnostico/data";
 import InsightPage from "./components/diagnostico/InsightPage";
 import InsightEscopoPage from "./components/diagnostico/InsightEscopoPage";
+import Plano2027Page from "./components/diagnostico/Plano2027Page";
 
 function App() {
   const pathname = window.location.pathname;
@@ -47,6 +48,10 @@ function App() {
   }
   if (pathname === "/diagnostico/insight/escopo" || pathname === "/diagnostico/insight/escopo/") {
     return <InsightEscopoPage />;
+  }
+
+  if (pathname === "/diagnostico/horizon-2027" || pathname === "/diagnostico/horizon-2027/") {
+    return <Plano2027Page />;
   }
 
   if (pathname === "/dashboard") {
