@@ -143,7 +143,6 @@ export const plano2027 = {
       itens: [
         "Núcleo Daniel + Thulio primeiro; contratação só com tese econômica clara.",
         "IA e automação absorvendo trabalho repetitivo antes de abrir vaga.",
-        "SEMOB, se confirmada, é renda pessoal — não deve ser contada como receita da Horizon.",
       ],
     },
   ] as Pilar[],
@@ -151,7 +150,6 @@ export const plano2027 = {
     "Qual é o caixa real e as contas em aberto da Horizon hoje, não em atualizações anteriores.",
     "Quais propostas citadas (Insight, Itamaracá, Alberto e outras) já foram assinadas e com que valor e recorrência.",
     "Status comercial real de Zyra: já há cliente pagante ou segue em lançamento.",
-    "Se e quando a renda da SEMOB se confirma, e se ela libera ou reduz a disponibilidade comercial de Daniel.",
     "Estrutura de distribuição entre Daniel e Thulio, para que a meta não vire fonte de conflito societário.",
   ],
   recomendacao:
