@@ -244,7 +244,7 @@ export default function Plano2027Page() {
               >
                 Total
               </span>
-              <span>Soma das três linhas de receita</span>
+              <span>Soma das linhas de receita</span>
               <b>{fmt(d.metaAnual)}</b>
             </Reveal>
           </ul>
@@ -252,6 +252,45 @@ export default function Plano2027Page() {
             Cuidado importante: estes valores são meta de faturamento, não
             MRR. A receita recorrente precisa ser acompanhada separadamente
             dos indicadores abaixo.
+          </p>
+        </div>
+      </section>
+
+      {/* Recorrência por produto */}
+      <section className="dg-section dg-tint" aria-labelledby="pl-recorrencia">
+        <div className="dg-wrap">
+          <Reveal className="dg-head">
+            <p className="dg-eyebrow">Qual sistema gera cada recorrência</p>
+            <h2 id="pl-recorrencia" className="dg-h2">
+              Os R$ 4 milhões de recorrência, produto por produto
+            </h2>
+          </Reveal>
+
+          <ol className="dg-problems">
+            {d.recorrenciaPorProduto.map((r, i) => (
+              <li key={r.produto} className="dg-problem">
+                <Reveal className="dg-num">
+                  <span aria-hidden="true">{i + 1}</span>
+                </Reveal>
+                <Reveal className="dg-pbody">
+                  <h3>{r.produto}</h3>
+                  <p>{r.sistema}</p>
+                  <div className="dg-conseq">
+                    <span>Tipo de recorrência</span>
+                    <p>{r.tipo}</p>
+                  </div>
+                  <div className="dg-conseq" style={{ borderLeftColor: "var(--ink)", marginTop: 12 }}>
+                    <span>Meta anual deste produto</span>
+                    <p>{fmt(r.valorAnual)}</p>
+                  </div>
+                </Reveal>
+              </li>
+            ))}
+          </ol>
+          <p className="dg-note">
+            Divisão por produto ainda é hipótese de trabalho — não substitui
+            o consentimento dos quatro sócios sobre escopo, sistema e preço de
+            cada linha antes de tratá-la como meta fechada.
           </p>
         </div>
       </section>

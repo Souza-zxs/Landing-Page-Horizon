@@ -16,6 +16,13 @@ export interface LinhaReceita {
   valor: number;
 }
 
+export interface RecorrenciaProduto {
+  produto: string;
+  sistema: string;
+  tipo: string;
+  valorAnual: number;
+}
+
 export interface Pilar {
   nome: string;
   itens: string[];
@@ -31,8 +38,10 @@ export const plano2027 = {
   contexto: [
     "Faturamento mensal da Horizon oscilou nos últimos meses, sem recorrência consolidada.",
     "Caixa da empresa é baixo e varia com cada recebimento pontual.",
-    "Núcleo operacional: Daniel (comercial, estratégia, segurança/infra) e Thulio.",
-    "Produtos em diferentes estágios: Horizon Cyber com oferta de entrada definida (assessment), Zyra perto do lançamento, ERP em desenvolvimento.",
+    "Sócios: Daniel, Thulio, Samuel (também dono da Insight Assessoria, cliente da Horizon) e Ygor.",
+    "Daniel (CEO, fazendo acontecer dentro da Paraíba) e Thulio (desenvolvimento) são o operacional — o coração da operação.",
+    "Samuel e Ygor são os sócios que levam a Horizon pra fora da Paraíba: presença em eventos e abertura de mercado em outros estados.",
+    "Produtos em diferentes estágios: Horizon Cyber com oferta de entrada definida (assessment), Zyra perto do lançamento (sobre a base do HDM), Horizon Connect validado no piloto da Insight, ERP em desenvolvimento.",
     "Base comercial existente: mais de 5 mil leads históricos, cerca de 2.316 de campanha de IA no WhatsApp e cerca de 3.000 contatos de outreach, hoje subaproveitada.",
     "Propostas em andamento com Insight Assessoria, Distribuidora Itamaracá e outros clientes ainda não fechadas ou não recorrentes.",
   ],
@@ -109,10 +118,29 @@ export const plano2027 = {
     "Patrimônio e participação societária dos fundadores.",
   ],
   distribuicao: [
-    { nome: "Produtos e SaaS", valor: 2_500_000 },
-    { nome: "Contratos recorrentes empresariais", valor: 1_500_000 },
-    { nome: "Projetos e implementações", valor: 1_000_000 },
+    { nome: "Recorrência (Zyra + Horizon Cyber + Horizon Connect)", valor: 4_000_000 },
+    { nome: "Projetos e implementações (sob medida, assessment avulso)", valor: 1_000_000 },
   ] as LinhaReceita[],
+  recorrenciaPorProduto: [
+    {
+      produto: "Zyra",
+      sistema: "SaaS de marketing, comercial e CS em um só lugar, sobre a base do HDM.",
+      tipo: "Assinatura mensal por plano/empresa.",
+      valorAnual: 1_500_000,
+    },
+    {
+      produto: "Horizon Cyber",
+      sistema: "Plano de monitoramento e cuidado contínuo após o assessment de entrada.",
+      tipo: "Mensalidade de segurança recorrente (care), separada do assessment avulso.",
+      valorAnual: 1_000_000,
+    },
+    {
+      produto: "Horizon Connect",
+      sistema: "Plataforma de operação para assessorias e operadores de contas (ex.: Insight/Shopee), validada no piloto da Insight.",
+      tipo: "Mensalidade por conta/cliente gerido na plataforma.",
+      valorAnual: 1_500_000,
+    },
+  ] as RecorrenciaProduto[],
   pilares: [
     {
       nome: "Comercial",
@@ -120,6 +148,8 @@ export const plano2027 = {
         "Diagnóstico consultivo como porta de entrada, não spam de base fria.",
         "Fechar o que já está em negociação antes de abrir frentes novas.",
         "Ciclo curto (Cyber, software sob medida) sustenta caixa enquanto ciclo longo (contas médias/grandes, institucional) amadurece.",
+        "Samuel e Ygor como motor comercial fora da Paraíba: representando a Horizon em eventos e abrindo mercado em outros estados.",
+        "Daniel organizando um evento de tecnologia empresarial na Paraíba (IA, automação e segurança cibernética) como vitrine local da Horizon.",
       ],
     },
     {
@@ -141,7 +171,9 @@ export const plano2027 = {
     {
       nome: "Pessoas",
       itens: [
-        "Núcleo Daniel + Thulio primeiro; contratação só com tese econômica clara.",
+        "Núcleo societário: Daniel e Thulio no operacional dentro da Paraíba (CEO e dev); Samuel e Ygor no comercial fora da Paraíba.",
+        "Contratação de equipe só com tese econômica clara.",
+        "Metas e escopo de cada recorrência passam pelo consentimento dos quatro sócios, não só de quem escreve o plano.",
         "IA e automação absorvendo trabalho repetitivo antes de abrir vaga.",
       ],
     },
@@ -150,8 +182,9 @@ export const plano2027 = {
     "Qual é o caixa real e as contas em aberto da Horizon hoje, não em atualizações anteriores.",
     "Quais propostas citadas (Insight, Itamaracá, Alberto e outras) já foram assinadas e com que valor e recorrência.",
     "Status comercial real de Zyra: já há cliente pagante ou segue em lançamento.",
-    "Estrutura de distribuição entre Daniel e Thulio, para que a meta não vire fonte de conflito societário.",
+    "Consentimento formal dos quatro sócios (Daniel, Thulio, Samuel, Ygor) sobre as metas e o escopo de cada recorrência antes de tratar este plano como compromisso.",
+    "Percentual de participação de cada sócio, para que a meta não vire fonte de conflito societário.",
   ],
   recomendacao:
-    "Trate cada mês como uma missão com três condições: faturar, preservar caixa e construir ativos. A meta de R$ 5 milhões só será realmente valiosa se a Horizon terminar 2027 mais lucrativa, recorrente e menos dependente de você e Thulio.",
+    "Trate cada mês como uma missão com três condições: faturar, preservar caixa e construir ativos. A meta de R$ 5 milhões só será realmente valiosa se a Horizon terminar 2027 mais lucrativa, recorrente e menos dependente de Daniel, Thulio, Samuel e Ygor individualmente.",
 };
