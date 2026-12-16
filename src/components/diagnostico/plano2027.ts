@@ -118,7 +118,7 @@ export const plano2027 = {
     "Patrimônio e participação societária dos fundadores.",
   ],
   distribuicao: [
-    { nome: "Recorrência (Zyra + Horizon Cyber + Horizon Connect)", valor: 4_000_000 },
+    { nome: "Recorrência (Zyra + Horizon Cyber + Horizon Connect + Seller)", valor: 4_500_000 },
     { nome: "Projetos e implementações (sob medida, assessment avulso)", valor: 1_000_000 },
   ] as LinhaReceita[],
   recorrenciaPorProduto: [
@@ -139,6 +139,12 @@ export const plano2027 = {
       sistema: "Plataforma de operação para assessorias e operadores de contas (ex.: Insight/Shopee), validada no piloto da Insight.",
       tipo: "Mensalidade por conta/cliente gerido na plataforma.",
       valorAnual: 1_500_000,
+    },
+    {
+      produto: "Seller (ecossistema)",
+      sistema: "Ecossistema de produtos pra vendedor de marketplace: Seller Scope (extensão de navegador por marketplace — Shopee, Mercado Livre, TikTok Shop — com vendas estimadas, faturamento estimado e nota do produto direto na busca/anúncio) e Seller Finance (gestão financeira para vendedores de marketplace).",
+      tipo: "Assinatura mensal ou anual por produto do ecossistema (Scope e Finance), vendida separada ou combinada.",
+      valorAnual: 500_000,
     },
   ] as RecorrenciaProduto[],
   pilares: [

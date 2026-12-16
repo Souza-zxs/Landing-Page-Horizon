@@ -245,13 +245,16 @@ export default function Plano2027Page() {
                 Total
               </span>
               <span>Soma das linhas de receita</span>
-              <b>{fmt(d.metaAnual)}</b>
+              <b>{fmt(d.distribuicao.reduce((acc, l) => acc + l.valor, 0))}</b>
             </Reveal>
           </ul>
           <p className="dg-note">
             Cuidado importante: estes valores são meta de faturamento, não
             MRR. A receita recorrente precisa ser acompanhada separadamente
-            dos indicadores abaixo.
+            dos indicadores abaixo. A soma por produto já passa dos{" "}
+            {fmt(d.metaAnual)} da trajetória mensal — tratar o excedente como
+            upside (o ecossistema Seller entrou depois, como linha adicional), não
+            como meta oficial reajustada sem revisão do plano mês a mês.
           </p>
         </div>
       </section>
@@ -262,7 +265,7 @@ export default function Plano2027Page() {
           <Reveal className="dg-head">
             <p className="dg-eyebrow">Qual sistema gera cada recorrência</p>
             <h2 id="pl-recorrencia" className="dg-h2">
-              Os R$ 4 milhões de recorrência, produto por produto
+              A recorrência, produto por produto
             </h2>
           </Reveal>
 
